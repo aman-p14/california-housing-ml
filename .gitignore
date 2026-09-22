@@ -1,0 +1,29 @@
+# Virtual environment
+.venv/
+venv/
+
+# Python generated files
+__pycache__/
+*.py[cod]
+
+# Jupyter temporary files
+.ipynb_checkpoints/
+
+# Environment variables / secrets
+.env
+.env.*
+
+# macOS
+.DS_Store
+
+# IDE settings
+.vscode/
+.idea/
+
+# Raw and processed datasets
+data/raw/
+data/processed/
+
+# Trained model artifacts
+models/*.pkl
+models/*.joblib
