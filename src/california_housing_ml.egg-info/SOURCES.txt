@@ -1,8 +1,0 @@
-README.md
-pyproject.toml
-src/california_housing_ml.egg-info/PKG-INFO
-src/california_housing_ml.egg-info/SOURCES.txt
-src/california_housing_ml.egg-info/dependency_links.txt
-src/california_housing_ml.egg-info/top_level.txt
-src/housing_ml/__init__.py
-src/housing_ml/data.py
