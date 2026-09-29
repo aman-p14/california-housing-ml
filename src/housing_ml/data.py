@@ -17,4 +17,4 @@ def load_housing_data():
         
     with tarfile.open(tarball_path) as housing_tarball:
         housing_tarball.extractall(path=DATA_DIR,filter="data")
-    return pd.read_csv("DATA_DIR/housing/housing.csv")       
+    return pd.read_csv(DATA_DIR/"housing"/"housing.csv")       
